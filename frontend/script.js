@@ -1,5 +1,7 @@
-// 🔥 CHANGE THIS AFTER BACKEND DEPLOY
+// Render deployment: use this URL
 const API_BASE = 'https://social-media-app-rtxu.onrender.com/api';
+
+// Local development: use this URL when testing locally
 // const API_BASE = 'http://localhost:5000/api';
 
 const usernameSpan = document.getElementById('username');
